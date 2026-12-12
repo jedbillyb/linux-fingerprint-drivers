@@ -1,6 +1,6 @@
 # FocalTech FT9366 (USB 2808:a658)
 
-**Status: Partial - open community driver; enroll completes (20/20) and live verify matched 6/10 attempts on an ASUS VivoBook S5602ZA, with 0/5 different-finger attempts accepted. Not upstream.**
+**Status: Partial - open community driver; enroll completes (20/20), live verify matched 7/8 scored attempts after a careful re-enrollment (8/10 frames offline), and 0/5 different-finger attempts were accepted. Also verified end-to-end through an isolated `fprintd`. Not upstream.**
 
 FocalTech **FT9366** fingerprint sensor behind a **Realtek RTS5811** USB
 bridge, sold as:
@@ -81,6 +81,34 @@ sudo G_MESSAGES_DEBUG=all ./builddir/examples/enroll
 sudo ./builddir/examples/verify
 ```
 
+To exercise the real `fprintd` path without replacing the system libfprint or
+touching `/var/lib/fprint`, run a private copy of `fprintd` against the build and
+give it its own storage directory:
+
+```sh
+PREF=/opt/fprint-test
+sudo install -d -m700 "$PREF/storage"
+sudo install -d -m755 "$PREF/bin" "$PREF/lib"
+sudo install -m755 /usr/libexec/fprintd "$PREF/bin/fprintd"
+sudo install -m644 "$(readlink -f builddir/libfprint/libfprint-2.so.2)" \
+     "$PREF/lib/libfprint-2.so.2.0.0"
+sudo ln -sf libfprint-2.so.2.0.0 "$PREF/lib/libfprint-2.so.2"
+sudo ln -sf libfprint-2.so.2 "$PREF/lib/libfprint-2.so"
+
+sudo systemctl stop fprintd
+sudo env LD_LIBRARY_PATH="$PREF/lib" STATE_DIRECTORY="$PREF/storage" \
+     "$PREF/bin/fprintd" &
+
+fprintd-list "$USER"
+fprintd-enroll -f right-index-finger
+fprintd-verify -f right-index-finger
+# When finished, stop the private daemon; the system service stays stopped.
+sudo pkill -x fprintd
+```
+
+The daemon talks to the system D-Bus, so PolicyKit applies as usual; only the
+libfprint library and the print storage are redirected.
+
 For a real installation, build **without** `-Ddrivers=ft9366`: the default
 build keeps every upstream driver in the resulting libfprint, so other
 fingerprint readers on the machine are not dropped.
@@ -92,13 +120,32 @@ building, or use a fork that already carries them.
 
 - **ASUS VivoBook S5602ZA (S5602ZA)**, Debian 12, kernel
   `6.1.0-54-amd64`; libfprint 1.94.100 built from branch `ft9366`.
-  - Enroll: **20/20** stages, no errors.
-  - Live verify, same finger: **6/10 matched**. The four failures were capture
-    placement/orientation problems or one noisy frame, not near-threshold
-    misses (they scored 1-3 inliers against a minimum of 4). Successful attempts
-    scored 4-23 inliers.
-  - Different finger: **0/5 accepted**, maximum NCC 0.32 (threshold 0.65).
+  - Enroll: **20/20** stages, both through the example tool and through
+    `fprintd`.
+  - Live verify, same finger, careful re-enrollment (same finger and a constant
+    position/orientation for all 20 enroll touches): **7/8 scored attempts
+    matched**. The successful attempts scored 22-95 inliers with ridge
+    correlation 0.85-0.94; the single failure was a noisy frame (6 inliers,
+    NCC 0.02). Replaying the dumped captures offline through the driver's own
+    matcher accepts **8/10** frames; the two rejects are one noisy frame and one
+    empty capture that the driver discards before scoring.
+  - An earlier session that re-enrolled while rolling the finger produced a
+    fragmented template (4 registration groups) and only 1-3 inliers on every
+    later genuine touch (0/10). Enrollment consistency matters more than the
+    matcher threshold: keep the finger at the same angle for all 20 touches,
+    and when the tool asks to "move your finger slightly", shift 1-2 mm without
+    rotating.
+  - Different finger: **0/5 accepted** in the clean run (3-8 inliers, maximum
+    NCC 0.44 against a 0.65 threshold); an earlier run also gave 0/5 with
+    maximum NCC 0.32.
   - Finger IRQs, image DAC and raw frames were all healthy on this revision.
+- End-to-end `fprintd` test: a **copy** of the distro `fprintd` running against
+  this libfprint build, with the D-Bus daemon on the system bus but an isolated
+  storage directory (`STATE_DIRECTORY`). `fprintd-list` found
+  `FocalTech FT9366 (RTS5811)`; enroll completed; a genuine touch returned
+  `verify-match`; a different finger returned `verify-no-match`. The system
+  `/usr/libexec/fprintd`, the system libfprint and `/var/lib/fprint` were not
+  modified.
 - The gap-map previously recorded `2808:a658` in an **ASUS VivoBook K6500ZC**;
   that model is kept in `MODELS`, but only the S5602ZA above was tested here.
 
