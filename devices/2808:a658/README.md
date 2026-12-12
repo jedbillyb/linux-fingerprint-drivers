@@ -151,9 +151,12 @@ building, or use a fork that already carries them.
 
 ## Caveats
 
-- The matcher is experimental. Expect false rejects; enroll with the finger in
-  the position and orientation you will actually use, and keep a password
-  fallback (`pam_fprintd` as `sufficient`, never `required`).
+- Only **enroll and verify** were exercised (example tools and the isolated
+  `fprintd`). PAM integration (login, lock screen, `sudo`) was **not** tested on
+  this unit; keep a password fallback and add it as `sufficient`, never
+  `required`.
+- The matcher is experimental. Expect false rejects, and enroll with the finger
+  in the position and orientation you will actually use.
 - The 0/5 impostor result is a small sample, not a security guarantee. Do not
   treat this driver as a security boundary.
 - Do not mix this with FocalTech's proprietary libfprint build; use one driver
