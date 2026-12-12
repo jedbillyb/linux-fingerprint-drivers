@@ -1,6 +1,6 @@
 # Devices with no known fix (contributor gap-map)
 
-The 94 USB fingerprint sensors below are on the official libfprint
+The 93 USB fingerprint sensors below are on the official libfprint
 [Unsupported Devices](https://gitlab.freedesktop.org/libfprint/wiki/-/wikis/Unsupported-Devices)
 list and have **no working driver here or upstream**. Devices already covered by
 an entry in [`devices/`](../devices/) (working or WIP) are omitted - check the
@@ -45,7 +45,6 @@ which continues the now closed !579; [entry](../devices/138a:0097/)).
 | `04f3:0c7f` | Acer Swift 3 |  |
 | `04f3:0c85` | ELAN:ARM-M4 ACER Aspire Vero |  |
 | `04f3:0c8a` | - |  |
-| `04f3:0c90` | ELAN:ARM-M4 ASUS Vivobook | MR [!641](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/641) (elanmoc PID, hardware-tested) |
 | `04f3:2706` | Asus Zenbook Pro UX580 |  |
 | `04f3:3032` | ASUS ZenBook UX330CA |  |
 | `04f3:3057` | ASUS VivoBook Pro 15 N580GD |  |

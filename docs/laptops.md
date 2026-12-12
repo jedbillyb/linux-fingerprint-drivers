@@ -17,7 +17,7 @@ lsusb        # find the reader, e.g. 27c6:55b4
 then look it up in the [main README](../README.md), or run
 `./tools/detect.sh` to have it matched for you.
 
-66 model listings map to a catalogued sensor; the rest are on the
+67 model listings map to a catalogued sensor; the rest are on the
 gap-map with no known fix, and a protocol dump for any of them is welcome.
 
 **Adding your machine** is the single most useful small contribution here.
@@ -121,6 +121,7 @@ in practice), **Stale** (abandoned lead), **No known fix**.
 
 | Laptop model | USB ID | Sensor | Status | Where to go |
 |--------------|--------|--------|--------|-------------|
+| ASUS Vivobook K3605VU | `04f3:0c90` | ELAN ARM-M4 (04f3:0c90) | Working | [entry](../devices/04f3:0c90/) |
 | ASUS ZenBook S UX391FA | `27c6:5201` | Goodix GF5288 / HTK32 bridge | Working | [entry](../devices/27c6:5201/) |
 | ASUS ZenBook S UX391UA | `27c6:5201` | Goodix GF5288 / HTK32 bridge | Working | [entry](../devices/27c6:5201/) |
 | ASUS ExpertBook B5 Flip | `04f3:0c77` | ELAN ARM-M4 | Partial | [entry](../devices/04f3:0c77/) |
@@ -133,7 +134,6 @@ in practice), **Stale** (abandoned lead), **No known fix**.
 | ASUS VivoBook Pro 15 N580GD | `04f3:3057` | - | No known fix | [gap-map](unsupported-devices.md) |
 | Asus Zenbook Pro UX580 | `04f3:2706` | - | No known fix | [gap-map](unsupported-devices.md) |
 | ASUS ZenBook UX330CA | `04f3:3032` | - | No known fix | [gap-map](unsupported-devices.md) |
-| ELAN:ARM-M4 ASUS Vivobook | `04f3:0c90` | lead: MR [!641](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/641) (elanmoc PID, hardware-tested) | No known fix | [gap-map](unsupported-devices.md) |
 | Focaltech FT9365, Asus VivoBook | `2808:a553` | lead: MR [!685](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/685) (focaltech_moc PID) | No known fix | [gap-map](unsupported-devices.md) |
 
 ## Acer
