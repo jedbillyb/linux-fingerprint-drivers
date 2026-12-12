@@ -146,6 +146,11 @@ building, or use a fork that already carries them.
   `verify-match`; a different finger returned `verify-no-match`. The system
   `/usr/libexec/fprintd`, the system libfprint and `/var/lib/fprint` were not
   modified.
+- GUI test: KDE's **User Manager** (`kcmshell5 kcm_users`) talked to that
+  isolated `fprintd`, detected the FT9366 and enrolled/verified a fingerprint
+  through the normal System Settings UI. This exercises the same
+  `application -> D-Bus -> fprintd -> libfprint -> sensor` path a desktop would
+  use, without installing anything system-wide.
 - The gap-map previously recorded `2808:a658` in an **ASUS VivoBook K6500ZC**;
   that model is kept in `MODELS`, but only the S5602ZA above was tested here.
 
