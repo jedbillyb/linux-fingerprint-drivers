@@ -1,6 +1,6 @@
 # Devices with no known fix (contributor gap-map)
 
-The 94 USB fingerprint sensors below are on the official libfprint
+The 93 USB fingerprint sensors below are on the official libfprint
 [Unsupported Devices](https://gitlab.freedesktop.org/libfprint/wiki/-/wikis/Unsupported-Devices)
 list and have **no working driver here or upstream**. Devices already covered by
 an entry in [`devices/`](../devices/) (working or WIP) are omitted - check the
@@ -123,7 +123,6 @@ which continues the now closed !579; [entry](../devices/138a:0097/)).
 | `27c6:5f91` | Honor Magicbook Art 14 |  |
 | `27c6:6382` | Dell XPS 9315 2-in-1 |  |
 | `2808:a553` | Focaltech FT9365, Asus VivoBook | MR [!685](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/685) (focaltech_moc PID) |
-| `2808:a658` | Asus Vivobook K6500zc |  |
 | `3538:0930` | External |  |
 
 _SPI sensors (ELAN7001/7002/079C, GXFP5187/51B7, GDIX51C0, fpc1020, etc.) are

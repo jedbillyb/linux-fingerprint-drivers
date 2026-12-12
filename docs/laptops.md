@@ -17,7 +17,7 @@ lsusb        # find the reader, e.g. 27c6:55b4
 then look it up in the [main README](../README.md), or run
 `./tools/detect.sh` to have it matched for you.
 
-65 model listings map to a catalogued sensor; the rest are on the
+67 model listings map to a catalogued sensor; the rest are on the
 gap-map with no known fix, and a protocol dump for any of them is welcome.
 
 **Adding your machine** is the single most useful small contribution here.
@@ -128,8 +128,9 @@ in practice), **Stale** (abandoned lead), **No known fix**.
 | ASUS ExpertBook B7 Flip | `04f3:0c77` | ELAN ARM-M4 | Partial | [entry](../devices/04f3:0c77/) |
 | ASUS ExpertBook B9403CVAR | `04f3:0c77` | ELAN ARM-M4 | Partial | [entry](../devices/04f3:0c77/) |
 | ASUS UX305CA | `04f3:0c3d` | ELAN press sensor | Partial | [entry](../devices/04f3:0c3d/) |
+| ASUS VivoBook K6500ZC | `2808:a658` | FocalTech FT9366 | Partial | [entry](../devices/2808:a658/) |
+| ASUS VivoBook S5602ZA | `2808:a658` | FocalTech FT9366 | Partial | [entry](../devices/2808:a658/) |
 | ASUS Vivobook f571gt- al318t | `04f3:3104` | lead: partial | No known fix | [gap-map](unsupported-devices.md) |
-| Asus Vivobook K6500zc | `2808:a658` | - | No known fix | [gap-map](unsupported-devices.md) |
 | ASUS VivoBook Pro 15 N580GD | `04f3:3057` | - | No known fix | [gap-map](unsupported-devices.md) |
 | Asus Zenbook Pro UX580 | `04f3:2706` | - | No known fix | [gap-map](unsupported-devices.md) |
 | ASUS ZenBook UX330CA | `04f3:3032` | - | No known fix | [gap-map](unsupported-devices.md) |

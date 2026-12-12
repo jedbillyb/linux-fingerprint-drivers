@@ -1,0 +1,20 @@
+Device: FocalTech FT9366 (USB 2808:a658, Realtek RTS5811 bridge)
+
+Driver authors:
+  V8V88V8V88 - original open driver: USB protocol, finger detection, capture
+    https://github.com/V8V88V8V88/ft9366-rek
+    https://github.com/V8V88V8V88/libfprint/tree/ft9366
+  Tattwamashi Nayak - capture reliability, matcher, enrollment, packaging
+    https://github.com/tattwamashi/libfprint/tree/ft9366
+    https://github.com/tattwamashi/libfprint-ft9366-pkg
+
+License: LGPL-2.1-or-later, as libfprint.
+
+Reference hardware report:
+  fidel - ASUS VivoBook S5602ZA (S5602ZA), Debian 12, kernel 6.1.0-54-amd64
+  Enrollment 20/20, live verify 6/10, different finger 0/5 accepted.
+  Tested with libfprint 1.94.100 from branch ft9366 (commit 06cda87).
+
+Related upstream discussion:
+  https://gitlab.freedesktop.org/libfprint/libfprint/-/work_items/902
+  https://gitlab.freedesktop.org/libfprint/libfprint/-/work_items/911
