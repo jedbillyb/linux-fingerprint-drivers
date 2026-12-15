@@ -1,6 +1,6 @@
 # Devices with no known fix (contributor gap-map)
 
-The 93 USB fingerprint sensors below are on the official libfprint
+The 92 USB fingerprint sensors below are on the official libfprint
 [Unsupported Devices](https://gitlab.freedesktop.org/libfprint/wiki/-/wikis/Unsupported-Devices)
 list and have **no working driver here or upstream**. Devices already covered by
 an entry in [`devices/`](../devices/) (working or WIP) are omitted - check the
@@ -101,7 +101,6 @@ which continues the now closed !579; [entry](../devices/138a:0097/)).
 | `1c7a:0300` | Acer Swift 1 (SF114-32-P78E)? | RE effort exists |
 | `1c7a:0577` | GTR5 mini |  |
 | `1c7a:057e` | Samsung GalaxyBook Pro 360 |  |
-| `27c6:5042` | External | MR [!681](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/681) (new driver, BENSS UA002) |
 | `27c6:5117` | MagicBook 2019 R7 / Huawei Matebook 13 2020 |  |
 | `27c6:5120` | Matebook D16 |  |
 | `27c6:5125` | HONOR HYM-WXX MagicBook 16 | MRs [!669](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/669), [!648](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/648) (goodix5125, both hardware-tested) |
