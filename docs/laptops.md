@@ -17,7 +17,7 @@ lsusb        # find the reader, e.g. 27c6:55b4
 then look it up in the [main README](../README.md), or run
 `./tools/detect.sh` to have it matched for you.
 
-68 model listings map to a catalogued sensor; the rest are on the
+70 model listings map to a catalogued sensor; the rest are on the
 gap-map with no known fix, and a protocol dump for any of them is welcome.
 
 **Adding your machine** is the single most useful small contribution here.
@@ -74,6 +74,8 @@ in practice), **Stale** (abandoned lead), **No known fix**.
 | Dell XPS 13 9305 | `27c6:5385` | Goodix HTK32 | Working | [entry](../devices/27c6:5385/) |
 | Dell XPS 13 9370 | `27c6:5385` | Goodix HTK32 | Working | [entry](../devices/27c6:5385/) |
 | Dell XPS 15 9570 | `27c6:5385` | Goodix HTK32 | Working | [entry](../devices/27c6:5385/) |
+| Dell Latitude 5420 Rugged | `0a5c:5834` | Broadcom ControlVault 2 / BCM5880 - vendor library route | Working (vendor blob) | [entry](../devices/0a5c:5834/) |
+| Dell Latitude 7480 | `0a5c:5834` | Broadcom ControlVault 2 / BCM5880 - vendor library route | Working (vendor blob) | [entry](../devices/0a5c:5834/) |
 | Dell XPS 13 9300 | `27c6:533c` | Goodix 533c - Dell OEM TOD blob route | Working (vendor blob) | [entry](../devices/27c6:533c/) |
 | Dell XPS 15 9500 | `27c6:533c` | Goodix 533c - Dell OEM TOD blob route | Working (vendor blob) | [entry](../devices/27c6:533c/) |
 | Dell Inspiron 5405 | `27c6:521d` | Goodix 521d | WIP | [entry](../devices/27c6:521d/) |
@@ -87,7 +89,6 @@ in practice), **Stale** (abandoned lead), **No known fix**.
 | Dell Inspiron 17 7000 | `27c6:538d` | - | No known fix | [gap-map](unsupported-devices.md) |
 | Dell Latitude 3490 | `138a:00a6` | - | No known fix | [gap-map](unsupported-devices.md) |
 | dell latitude 7200 | `06cb:00bc` | - | No known fix | [gap-map](unsupported-devices.md) |
-| Dell Latitude 7480 | `0a5c:5834` | lead: MR [!672](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/672) (new cv2 ControlVault2 driver, hardware-tested) | No known fix | [gap-map](unsupported-devices.md) |
 | Dell Latitude e5470 | `0a5c:5805` | - | No known fix | [gap-map](unsupported-devices.md) |
 | Dell Latitude E6530 | `0a5c:5801` | - | No known fix | [gap-map](unsupported-devices.md) |
 | Dell Precision 7550 | `0a5c:5842` | - | No known fix | [gap-map](unsupported-devices.md) |

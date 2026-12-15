@@ -1,6 +1,6 @@
 # Devices with no known fix (contributor gap-map)
 
-The 92 USB fingerprint sensors below are on the official libfprint
+The 91 USB fingerprint sensors below are on the official libfprint
 [Unsupported Devices](https://gitlab.freedesktop.org/libfprint/wiki/-/wikis/Unsupported-Devices)
 list and have **no working driver here or upstream**. Devices already covered by
 an entry in [`devices/`](../devices/) (working or WIP) are omitted - check the
@@ -68,7 +68,6 @@ which continues the now closed !579; [entry](../devices/138a:0097/)).
 | `0a5c:5801` | Dell Latitude E6530 |  |
 | `0a5c:5802` | Dell Precision M4800 |  |
 | `0a5c:5805` | Dell Latitude e5470 |  |
-| `0a5c:5834` | Dell Latitude 7480 | MR [!672](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/672) (new cv2 ControlVault2 driver, hardware-tested) |
 | `0a5c:5840` | - |  |
 | `0a5c:5841` | - |  |
 | `0a5c:5842` | Dell Precision 7550 |  |

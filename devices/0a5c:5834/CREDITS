@@ -1,0 +1,8 @@
+Device: Broadcom ControlVault 2 / BCM5880 0a5c:5834 (Dell Latitude 5420 Rugged)
+
+Vendor-library route (not libfprint):
+  Wyatt Winters - https://github.com/wyatt-winters/controlvault2-linux
+  License: MIT (project code); Broadcom host library proprietary, downloaded at install, not redistributed
+
+Open native driver in review: libfprint MR !672
+  https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/672
