@@ -158,6 +158,7 @@ itself is always the authority.
 | 04e8:7305 | Samsung 7305 | [!586](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/586) | |
 | 04e8:730b | Samsung 730B (image) | [!556](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/556) | |
 | 04f3:0c3d | ELAN press sensor (FeinTech FPS00201) | [!654](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/654) | [entry](devices/04f3:0c3d/) - needs a lower touch delta on this pad |
+| 27c6:5042 | Goodix BENSS UA002 (external) | [!681](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/681) | [entry](devices/27c6:5042/) - works on Fedora 45 via mbeps's packaged build |
 | 1c7a:0576 | EgisTec 0576 | [!571](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/571) | |
 | 1c7a:0575 | EgisTec EGIS0575 (swipe) | [!695](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/695), [!357](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/357) | !695 (2026-11) rebases the stalled !357 and fixes its reported bugs; author uses it daily on an Acer Swift 3 SF314-43 |
 | 298d:2033 | NextBiometrics NB-2033-U | [!574](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/574) | |

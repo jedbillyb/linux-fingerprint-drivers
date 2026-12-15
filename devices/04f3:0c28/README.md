@@ -39,6 +39,23 @@ are instead of being faked as swipe devices.
 The two are independent; !530 is the more fundamental change and is actively
 rebased on master.
 
+## Community press driver (FeinTech FPS00200)
+
+[mbeps/fedora-fingerprint-drivers](https://github.com/mbeps/fedora-fingerprint-drivers)
+has a standalone `elan0c28` driver that works differently from both MRs: a
+native press-mode `FpDevice` using the pure C99 small-area matcher shared with
+the [27c6:5042 entry](../27c6:5042/), with no OpenCV.
+
+- Inverts the 14-bit pixels (16383 - px) so the matcher sees the finger as positive.
+- Re-calibrates when the mean delta is over 500, and treats `0x00` and `0xaf`
+  as "not ready" and polls again.
+- Enrolls from 10 presses, rejecting low coverage and repeated placements,
+  and waits for the finger to lift between captures.
+
+Tested by @mbeps on a FeinTech FPS00200 (96x96, FW 0x0140) on Fedora 45 (see
+[#55](https://github.com/jedbillyb/linux-fingerprint-drivers/issues/55)). Build it with
+`./scripts/build-rpm.sh --target elan0c28` in that repo.
+
 ## How to try them
 
 ```sh

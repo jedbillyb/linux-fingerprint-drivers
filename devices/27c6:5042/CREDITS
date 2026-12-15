@@ -1,0 +1,14 @@
+Device: Goodix BENSS UA002 (USB 27c6:5042), external dongle
+Device ID(s): 27c6:5042
+
+Status: working via an unmerged upstream MR, packaged for Fedora 45
+
+Driver and small-area matcher: Marco Ziliani (@rylos78)
+  https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/681
+
+Fedora packaging, shared matcher split, ModemManager udev rule and testing:
+  mbeps (@mbeps)
+  https://github.com/mbeps/fedora-fingerprint-drivers
+  https://github.com/jedbillyb/linux-fingerprint-drivers/issues/55
+
+libfprint is licensed LGPL-2.1; these patches follow that license.

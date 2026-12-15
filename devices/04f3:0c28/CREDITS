@@ -9,4 +9,7 @@ Improvement authors:
     https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/530
     Continues MR !418 by the original sigfm author
 
+  mbeps (@mbeps) - standalone elan0c28 press driver (FeinTech FPS00200)
+    https://github.com/mbeps/fedora-fingerprint-drivers
+
 Part of libfprint; LGPL-2.1.
