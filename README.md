@@ -153,7 +153,7 @@ itself is always the authority.
 | 06cb:00b7 | Validity VCSFW 0xd51 | [!626](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/626) | registered, untested; HP G6 series |
 | 2808:c652 | FocalTech FT9362 (match-on-host) | [!588](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/588) | |
 | 2808:9338 / 93a9 | FocalTech FT9201 | [!572](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/572) | |
-| 10a5:9200 | FPC1022 (FPC Disum) | [!570](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/570) | |
+| 10a5:9200 | FPC1022 (FPC Disum) | [!570](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/570) | [entry](devices/10a5:9200/) - works on Linux Mint 22 / Ubuntu 24.04 via the packaged gotenksIN fork (Redmi Book Pro 14S) |
 | 10a5:9924 | FPC match-on-host (Honor) | [!611](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/611), [!666](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/666) | !666 picks up !611 and fixes the USB reset that broke enrollment |
 | 04e8:7305 | Samsung 7305 | [!586](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/586) | |
 | 04e8:730b | Samsung 730B (image) | [!556](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/556) | |

@@ -17,7 +17,7 @@ lsusb        # find the reader, e.g. 27c6:55b4
 then look it up in the [main README](../README.md), or run
 `./tools/detect.sh` to have it matched for you.
 
-67 model listings map to a catalogued sensor; the rest are on the
+68 model listings map to a catalogued sensor; the rest are on the
 gap-map with no known fix, and a protocol dump for any of them is welcome.
 
 **Adding your machine** is the single most useful small contribution here.
@@ -179,6 +179,7 @@ in practice), **Stale** (abandoned lead), **No known fix**.
 | Laptop model | USB ID | Sensor | Status | Where to go |
 |--------------|--------|--------|--------|-------------|
 | Xiaomi RedmiBook 14 Pro | `10a5:9201` | FPC Sensor Controller L:0001 - fingerprint-ocv | Working (vendor blob) | [entry](../devices/10a5:9201/) |
+| Xiaomi Redmi Book Pro 14S | `10a5:9200` | FPC1022 (FPC Disum, USB) | WIP | [entry](../devices/10a5:9200/) |
 | Mi RedmiBook 15 2022 Pro | `27c6:589a` | - | No known fix | [gap-map](unsupported-devices.md) |
 | Mi RedmiBook Pro | `27c6:581a` | - | No known fix | [gap-map](unsupported-devices.md) |
 | Redmi Book Pro, 14" AMD | `04f3:0c70` | - | No known fix | [gap-map](unsupported-devices.md) |

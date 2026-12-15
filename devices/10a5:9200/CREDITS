@@ -5,4 +5,6 @@ Status: unmerged libfprint merge request !570
 Author: Sergey Subbotin (@ssubbotin)
 MR: https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/570
 
+Packaged fork: https://github.com/gotenksIN/libfprint-fpc-disum (Omkar Chandorkar, @gotenksIN; archived 2026-11-29)
+
 Part of libfprint (LGPL-2.1).
