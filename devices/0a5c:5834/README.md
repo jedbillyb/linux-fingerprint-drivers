@@ -34,6 +34,7 @@ Not a libfprint driver. Tested on a single machine so far. Keep password auth wo
 
 - Dell Latitude 5420 Rugged, ControlVault firmware 4.12.015, Kubuntu 26.04 (Plasma 6.6):
   enroll, match, reject, Plasma lock-screen unlock.
+- Dell Latitude 7480: same USB ID, not yet confirmed.
 
 ## License note
 

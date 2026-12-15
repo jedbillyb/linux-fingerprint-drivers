@@ -17,7 +17,7 @@ lsusb        # find the reader, e.g. 27c6:55b4
 then look it up in the [main README](../README.md), or run
 `./tools/detect.sh` to have it matched for you.
 
-65 model listings map to a catalogued sensor; the rest are on the
+70 model listings map to a catalogued sensor; the rest are on the
 gap-map with no known fix, and a protocol dump for any of them is welcome.
 
 **Adding your machine** is the single most useful small contribution here.
@@ -75,6 +75,7 @@ in practice), **Stale** (abandoned lead), **No known fix**.
 | Dell XPS 13 9370 | `27c6:5385` | Goodix HTK32 | Working | [entry](../devices/27c6:5385/) |
 | Dell XPS 15 9570 | `27c6:5385` | Goodix HTK32 | Working | [entry](../devices/27c6:5385/) |
 | Dell Latitude 5420 Rugged | `0a5c:5834` | Broadcom ControlVault 2 / BCM5880 - vendor library route | Working (vendor blob) | [entry](../devices/0a5c:5834/) |
+| Dell Latitude 7480 | `0a5c:5834` | Broadcom ControlVault 2 / BCM5880 - vendor library route | Working (vendor blob) | [entry](../devices/0a5c:5834/) |
 | Dell XPS 13 9300 | `27c6:533c` | Goodix 533c - Dell OEM TOD blob route | Working (vendor blob) | [entry](../devices/27c6:533c/) |
 | Dell XPS 15 9500 | `27c6:533c` | Goodix 533c - Dell OEM TOD blob route | Working (vendor blob) | [entry](../devices/27c6:533c/) |
 | Dell Inspiron 5405 | `27c6:521d` | Goodix 521d | WIP | [entry](../devices/27c6:521d/) |
@@ -88,7 +89,6 @@ in practice), **Stale** (abandoned lead), **No known fix**.
 | Dell Inspiron 17 7000 | `27c6:538d` | - | No known fix | [gap-map](unsupported-devices.md) |
 | Dell Latitude 3490 | `138a:00a6` | - | No known fix | [gap-map](unsupported-devices.md) |
 | dell latitude 7200 | `06cb:00bc` | - | No known fix | [gap-map](unsupported-devices.md) |
-| Dell Latitude 7480 | `0a5c:5834` | lead: MR [!672](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/672) (new cv2 ControlVault2 driver, hardware-tested) | No known fix | [gap-map](unsupported-devices.md) |
 | Dell Latitude e5470 | `0a5c:5805` | - | No known fix | [gap-map](unsupported-devices.md) |
 | Dell Latitude E6530 | `0a5c:5801` | - | No known fix | [gap-map](unsupported-devices.md) |
 | Dell Precision 7550 | `0a5c:5842` | - | No known fix | [gap-map](unsupported-devices.md) |
@@ -122,18 +122,19 @@ in practice), **Stale** (abandoned lead), **No known fix**.
 
 | Laptop model | USB ID | Sensor | Status | Where to go |
 |--------------|--------|--------|--------|-------------|
+| ASUS Vivobook K3605VU | `04f3:0c90` | ELAN ARM-M4 (04f3:0c90) | Working | [entry](../devices/04f3:0c90/) |
 | ASUS ZenBook S UX391FA | `27c6:5201` | Goodix GF5288 / HTK32 bridge | Working | [entry](../devices/27c6:5201/) |
 | ASUS ZenBook S UX391UA | `27c6:5201` | Goodix GF5288 / HTK32 bridge | Working | [entry](../devices/27c6:5201/) |
 | ASUS ExpertBook B5 Flip | `04f3:0c77` | ELAN ARM-M4 | Partial | [entry](../devices/04f3:0c77/) |
 | ASUS ExpertBook B7 Flip | `04f3:0c77` | ELAN ARM-M4 | Partial | [entry](../devices/04f3:0c77/) |
 | ASUS ExpertBook B9403CVAR | `04f3:0c77` | ELAN ARM-M4 | Partial | [entry](../devices/04f3:0c77/) |
 | ASUS UX305CA | `04f3:0c3d` | ELAN press sensor | Partial | [entry](../devices/04f3:0c3d/) |
+| ASUS VivoBook K6500ZC | `2808:a658` | FocalTech FT9366 | Partial | [entry](../devices/2808:a658/) |
+| ASUS VivoBook S5602ZA | `2808:a658` | FocalTech FT9366 | Partial | [entry](../devices/2808:a658/) |
 | ASUS Vivobook f571gt- al318t | `04f3:3104` | lead: partial | No known fix | [gap-map](unsupported-devices.md) |
-| Asus Vivobook K6500zc | `2808:a658` | - | No known fix | [gap-map](unsupported-devices.md) |
 | ASUS VivoBook Pro 15 N580GD | `04f3:3057` | - | No known fix | [gap-map](unsupported-devices.md) |
 | Asus Zenbook Pro UX580 | `04f3:2706` | - | No known fix | [gap-map](unsupported-devices.md) |
 | ASUS ZenBook UX330CA | `04f3:3032` | - | No known fix | [gap-map](unsupported-devices.md) |
-| ELAN:ARM-M4 ASUS Vivobook | `04f3:0c90` | lead: MR [!641](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/641) (elanmoc PID, hardware-tested) | No known fix | [gap-map](unsupported-devices.md) |
 | Focaltech FT9365, Asus VivoBook | `2808:a553` | lead: MR [!685](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/685) (focaltech_moc PID) | No known fix | [gap-map](unsupported-devices.md) |
 
 ## Acer
@@ -179,6 +180,7 @@ in practice), **Stale** (abandoned lead), **No known fix**.
 | Laptop model | USB ID | Sensor | Status | Where to go |
 |--------------|--------|--------|--------|-------------|
 | Xiaomi RedmiBook 14 Pro | `10a5:9201` | FPC Sensor Controller L:0001 - fingerprint-ocv | Working (vendor blob) | [entry](../devices/10a5:9201/) |
+| Xiaomi Redmi Book Pro 14S | `10a5:9200` | FPC1022 (FPC Disum, USB) | WIP | [entry](../devices/10a5:9200/) |
 | Mi RedmiBook 15 2022 Pro | `27c6:589a` | - | No known fix | [gap-map](unsupported-devices.md) |
 | Mi RedmiBook Pro | `27c6:581a` | - | No known fix | [gap-map](unsupported-devices.md) |
 | Redmi Book Pro, 14" AMD | `04f3:0c70` | - | No known fix | [gap-map](unsupported-devices.md) |

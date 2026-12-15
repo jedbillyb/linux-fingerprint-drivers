@@ -1,0 +1,9 @@
+Device: ELAN ARM-M4 (04f3:0c90)
+Device ID(s): 04f3:0c90
+
+Status: working (community TOD module, not upstream)
+Author: Melih Cimen (@melihcimen)
+Source: https://github.com/melihcimen/elan-04f3-0c90-fingerprint
+Based on: Davide Depau's elanmoc2 driver, https://gitlab.freedesktop.org/Depau/libfprint (branch elanmoc2-working, commit 3d489eb)
+
+LGPL-2.1-or-later.

@@ -1,6 +1,6 @@
 # Devices with no known fix (contributor gap-map)
 
-The 95 USB fingerprint sensors below are on the official libfprint
+The 91 USB fingerprint sensors below are on the official libfprint
 [Unsupported Devices](https://gitlab.freedesktop.org/libfprint/wiki/-/wikis/Unsupported-Devices)
 list and have **no working driver here or upstream**. Devices already covered by
 an entry in [`devices/`](../devices/) (working or WIP) are omitted - check the
@@ -45,7 +45,6 @@ which continues the now closed !579; [entry](../devices/138a:0097/)).
 | `04f3:0c7f` | Acer Swift 3 |  |
 | `04f3:0c85` | ELAN:ARM-M4 ACER Aspire Vero |  |
 | `04f3:0c8a` | - |  |
-| `04f3:0c90` | ELAN:ARM-M4 ASUS Vivobook | MR [!641](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/641) (elanmoc PID, hardware-tested) |
 | `04f3:2706` | Asus Zenbook Pro UX580 |  |
 | `04f3:3032` | ASUS ZenBook UX330CA |  |
 | `04f3:3057` | ASUS VivoBook Pro 15 N580GD |  |
@@ -69,7 +68,6 @@ which continues the now closed !579; [entry](../devices/138a:0097/)).
 | `0a5c:5801` | Dell Latitude E6530 |  |
 | `0a5c:5802` | Dell Precision M4800 |  |
 | `0a5c:5805` | Dell Latitude e5470 |  |
-| `0a5c:5834` | Dell Latitude 7480 | MR [!672](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/672) (new cv2 ControlVault2 driver, hardware-tested) |
 | `0a5c:5840` | - |  |
 | `0a5c:5841` | - |  |
 | `0a5c:5842` | Dell Precision 7550 |  |
@@ -102,7 +100,6 @@ which continues the now closed !579; [entry](../devices/138a:0097/)).
 | `1c7a:0300` | Acer Swift 1 (SF114-32-P78E)? | RE effort exists |
 | `1c7a:0577` | GTR5 mini |  |
 | `1c7a:057e` | Samsung GalaxyBook Pro 360 |  |
-| `27c6:5042` | External | MR [!681](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/681) (new driver, BENSS UA002) |
 | `27c6:5117` | MagicBook 2019 R7 / Huawei Matebook 13 2020 |  |
 | `27c6:5120` | Matebook D16 |  |
 | `27c6:5125` | HONOR HYM-WXX MagicBook 16 | MRs [!669](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/669), [!648](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/648) (goodix5125, both hardware-tested) |
@@ -124,7 +121,6 @@ which continues the now closed !579; [entry](../devices/138a:0097/)).
 | `27c6:5f91` | Honor Magicbook Art 14 |  |
 | `27c6:6382` | Dell XPS 9315 2-in-1 |  |
 | `2808:a553` | Focaltech FT9365, Asus VivoBook | MR [!685](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/685) (focaltech_moc PID) |
-| `2808:a658` | Asus Vivobook K6500zc |  |
 | `3538:0930` | External |  |
 
 _SPI sensors (ELAN7001/7002/079C, GXFP5187/51B7, GDIX51C0, fpc1020, etc.) are
