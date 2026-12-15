@@ -68,7 +68,7 @@ Notes:
 
 - Linux Mint 22.3 Cinnamon (Ubuntu 24.04 base), `fprintd` `1.94.3-1`, gotenksIN
   fork at `5df00b3` built locally as above, Xiaomi Redmi Book Pro 14S (DMI
-  vendor `TIMI`). `img-capture`, enroll (5/5), verify, `sudo`, polkit and
+  vendor `TIMI`). `img-capture`, enroll (5/5), verify, `sudo` and
   Cinnamon lock-screen unlock working on 2026-12-14. Single reporter, single
   machine.
 
