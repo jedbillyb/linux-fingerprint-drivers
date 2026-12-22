@@ -1,0 +1,19 @@
+Device: Goodix GXFP5120 (SPI, ITE EC)
+Device ID(s): ACPI HID GXFP5120 (SPI, not USB)
+
+Status: working (community libfprint fork, not upstream)
+Author: steffeno (@semiflux)
+Source: https://github.com/semiflux/gxfp5120-linux
+Branch: master, commit 76295823fe0dac036dc7c53c20e1e8a87622d083
+Base: libfprint v1.94.100
+
+Matcher:
+  berkekbgz - libfprint-goodix-spi (Chicago matcher, LGPL)
+    https://github.com/berkekbgz/libfprint-goodix-spi
+
+Prior work:
+  goodix-fp-dump - https://github.com/goodix-fp-linux-dev/goodix-fp-dump
+  gxfp5130-linux - https://github.com/Metrohan/gxfp5130-linux
+  Sigfrodr/libfprint-goodixtls - https://github.com/Sigfrodr/libfprint-goodixtls
+
+License: LGPL-2.1-or-later (driver); LGPL-2.1 (libfprint).
