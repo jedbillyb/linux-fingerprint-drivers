@@ -1,0 +1,18 @@
+Device: Realtek RTS5812 bridge + TDK sensor (USB 0bda:5812)
+Device ID(s): 0bda:5812
+
+Status: experimental out-of-tree libfprint driver, not upstream
+
+Author: Bruno Eberhard (@BrunoEberhard), developed with Claude Code
+  Driver, protocol notes and install scripts:
+  https://github.com/BrunoEberhard/libfprint-rtk5812
+
+Driver base: libfprint commit e7d5dff00aec813df43ed8d13dcd5b5e6ee1ca9b
+  (v1.94.100-14), https://gitlab.freedesktop.org/libfprint/libfprint.git
+
+Independent driver for the same device:
+  christianfarmerf - libfprint-rts5812
+  https://github.com/christianfarmerf/libfprint-rts5812
+
+Driver code is LGPL-2.1-or-later. Vendor firmware and keys are not
+redistributed; users extract them from their own copy of the Lenovo package.
