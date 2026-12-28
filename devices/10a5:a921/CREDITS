@@ -1,0 +1,18 @@
+Device: FPC1260 / FPC Sensor Controller (USB 10a5:a921)
+Device ID(s): 10a5:a921
+
+Status: working via a community libfprint fork
+
+Driver: vasilews (@vasilews)
+  https://github.com/vasilews/libfprint
+
+Packaging, OpenCV 5 support, stricter matching and two-finger check:
+  KLERZ (@KLERZ)
+  https://github.com/KLERZ/libfprint
+
+Original device report:
+  https://github.com/jedbillyb/linux-fingerprint-drivers/issues/41
+
+Testing on HONOR GLO-FX6P: SeeDborg (@SeeDborg)
+
+libfprint is licensed LGPL-2.1; the driver follows that license.

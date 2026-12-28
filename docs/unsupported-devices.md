@@ -1,6 +1,6 @@
 # Devices with no known fix (contributor gap-map)
 
-The 90 USB fingerprint sensors below are on the official libfprint
+The 89 USB fingerprint sensors below are on the official libfprint
 [Unsupported Devices](https://gitlab.freedesktop.org/libfprint/wiki/-/wikis/Unsupported-Devices)
 list and have **no working driver here or upstream**. Devices already covered by
 an entry in [`devices/`](../devices/) (working or WIP) are omitted - check the
@@ -82,7 +82,6 @@ which continues the now closed !579; [entry](../devices/138a:0097/)).
 | `10a5:0007` | LG GRAM 2018 |  |
 | `10a5:a120` | - |  |
 | `10a5:a900` | magikbook 14x |  |
-| `10a5:a921` | Honor Magicbook x16 plus 2024 |  |
 | `10a5:e340` | Acer Swift 3 OLED (SF314-71-56U3) |  |
 | `1188:9545` | - |  |
 | `138a:0007` | - |  |

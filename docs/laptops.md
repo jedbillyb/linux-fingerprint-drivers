@@ -17,7 +17,7 @@ lsusb        # find the reader, e.g. 27c6:55b4
 then look it up in the [main README](../README.md), or run
 `./tools/detect.sh` to have it matched for you.
 
-73 model listings map to a catalogued sensor; the rest are on the
+77 model listings map to a catalogued sensor; the rest are on the
 gap-map with no known fix, and a protocol dump for any of them is welcome.
 
 **Adding your machine** is the single most useful small contribution here.
@@ -172,9 +172,12 @@ in practice), **Stale** (abandoned lead), **No known fix**.
 
 | Laptop model | USB ID | Sensor | Status | Where to go |
 |--------------|--------|--------|--------|-------------|
+| HONOR DRA-XX | `10a5:a921` | FPC1260 / FPC Sensor Controller | Working | [entry](../devices/10a5:a921/) |
+| HONOR GLO-FX6P | `10a5:a921` | FPC1260 / FPC Sensor Controller | Working | [entry](../devices/10a5:a921/) |
+| Honor MagicBook X14 (FRI-H56) | `10a5:a921` | FPC1260 / FPC Sensor Controller | Working | [entry](../devices/10a5:a921/) |
+| Honor MagicBook X16 Plus 2024 | `10a5:a921` | FPC1260 / FPC Sensor Controller | Working | [entry](../devices/10a5:a921/) |
 | HONOR HYM-WXX MagicBook 16 | `27c6:5125` | lead: MRs [!669](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/669), [!648](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/648) (goodix5125, both hardware-tested) | No known fix | [gap-map](unsupported-devices.md) |
 | Honor Magicbook Art 14 | `27c6:5f91` | - | No known fix | [gap-map](unsupported-devices.md) |
-| Honor Magicbook x16 plus 2024 | `10a5:a921` | - | No known fix | [gap-map](unsupported-devices.md) |
 | Honor MagicBook X16Pro Ryzen 7 7840HS | `27c6:5f10` | - | No known fix | [gap-map](unsupported-devices.md) |
 
 ## Xiaomi / Redmi
