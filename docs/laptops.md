@@ -60,7 +60,7 @@ in practice), **Stale** (abandoned lead), **No known fix**.
 | Lenovo ThinkPad X1 Carbon Gen 6 | `138a:0097` | Validity/Synaptics VFS0097 (VCSFW) | WIP | [entry](../devices/138a:0097/) |
 | Ideapad 5 | `27c6:55a2` | - | No known fix | [gap-map](unsupported-devices.md) |
 | Lenovo IdeaPad 3-15ARE05 | `04f3:0c57` | - | No known fix | [gap-map](unsupported-devices.md) |
-| Lenovo ThinkPad E14 | `27c6:5503` | - | No known fix | [gap-map](unsupported-devices.md) |
+| Lenovo ThinkPad E14 / IdeaPad 3 14ITL6 | `27c6:5503` | - | No known fix | [gap-map](unsupported-devices.md) |
 | lenovo Yoga 720 | `06cb:0081` | - | No known fix | [gap-map](unsupported-devices.md) |
 | Thinkpad C740, Yoga | `06cb:00be` | lead: RE effort exists | No known fix | [gap-map](unsupported-devices.md) |
 | ThinkPad E14 | `06cb:00da` | - | No known fix | [gap-map](unsupported-devices.md) |
