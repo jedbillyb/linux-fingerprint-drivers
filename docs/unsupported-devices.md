@@ -108,7 +108,7 @@ which continues the now closed !579; [entry](../devices/138a:0097/)).
 | `27c6:5381` | - |  |
 | `27c6:538c` | Dell Inspiron 17 7000 |  |
 | `27c6:538d` | Dell Inspiron 17 7000 |  |
-| `27c6:5503` | Lenovo ThinkPad E14 |  |
+| `27c6:5503` | Lenovo ThinkPad E14 / IdeaPad 3 14ITL6 |  |
 | `27c6:5584` | yoga 730-13IWL 81JR |  |
 | `27c6:55a2` | Ideapad 5 |  |
 | `27c6:55a4` | Thinkpad E14 / Thinkbook 13s-IWL |  |
